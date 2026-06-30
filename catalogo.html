@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Catálogo</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">
+<img src="img/logo.png" alt="logo">
+<h1>Licorera Alejandría</h1>
+</div>
+
+<nav>
+<a href="index.html">Inicio</a>
+<a href="catalogo.html">Catálogo</a>
+<a href="login.html">Ingresar</a>
+<a href="registro.html">Registro</a>
+</nav>
+
+</header>
+
+<section class="productos">
+
+<h2 class="titulo">
+Catálogo de Productos
+</h2>
+
+<div class="grid">
+
+<div class="card">
+<img src="img/oldparr.jpg">
+<h3>Old Parr 12 años</h3>
+<p>$120.000</p>
+<button onclick="agregarProducto('Old Parr 12 años',120000)">
+    Agregar al carrito
+</button>
+</div>
+
+<div class="card">
+<img src="img/ron.jpg">
+<h3>Ron Medellín</h3>
+<p>$65.000</p>
+<button onclick="agregarProducto('Ron Medellín',65000)">
+    Agregar al carrito
+</button>
+</div>
+
+<div class="card">
+<img src="img/vodka.jpg">
+<h3>Smirnoff</h3>
+<p>$55.000</p>
+<button onclick="agregarProducto('Smirnoff',55000)">
+    Agregar al carrito
+</button>
+</div>
+
+<div class="card">
+<img src="img/aguardiente.jpg">
+<h3>Aguardiente Amarillo</h3>
+<p>$45.000</p>
+<button onclick="agregarProducto('Aguardiente Amarillo',45000)">
+    Agregar al carrito
+</button>
+</div>
+
+<div class="card">
+<img src="img/buchanans.jpg">
+<h3>Buchanan's</h3>
+<p>$180.000</p>
+<button onclick='agregarProducto("buchanans",180000)'>
+    Agregar al carrito
+</button>
+</div>
+
+<div class="card">
+<img src="img/corona.jpg">
+<h3>Cerveza Corona</h3>
+<p>$12.000</p>
+<button onclick="agregarProducto('Cerveza Corona',12000)">
+    Agregar al carrito
+</button>
+</div>
+
+</div>
+
+</section>
+
+<footer>
+<p>Licorera Alejandría © 2026</p>
+</footer>
+
+<script src="js/script.js"></script>
+
+</body>
+</html>
